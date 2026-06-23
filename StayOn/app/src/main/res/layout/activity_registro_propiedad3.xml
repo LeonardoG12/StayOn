@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="15dp"
+        android:textSize="18sp"
+        android:textColor="?attr/colorPrimary"
+        android:text="Rellena los datos de tu propiedad"
+        android:textAlignment="center"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textFieldCorreo"
+        android:layout_width="match_parent"
+        android:layout_height="330dp"
+        android:layout_margin="15dp"
+        app:helperText="Escribe características separadas por comas, como: metros cuadrados, servicios, estacionamiento, alberca...">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/EdittextDetalles"
+            android:layout_width="match_parent"
+            android:layout_height="290dp"
+            android:hint="Detalles"
+            android:inputType="textMultiLine"
+            android:gravity="top|start"
+            android:padding="10dp"
+            android:lines="30"
+            android:maxLines="30"
+            android:minLines="3" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+    <Button
+        android:id="@+id/botonSeleccionar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.Material3.Button.IconButton.Outlined"
+        android:layout_margin="15dp"
+        android:text="Selecciona las imagenes" />
+
+
+    <Button
+        android:id="@+id/botonFinalizar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.Material3.Button.IconButton.Filled"
+        android:layout_margin="15dp"
+        android:text="Finalizar" />
+
+</LinearLayout>

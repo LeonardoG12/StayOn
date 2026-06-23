@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    android:fitsSystemWindows="true"
+    android:gravity="center"
+    android:orientation="vertical">
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingBottom="16dp"
+        android:text="Detalle de Ocupación"
+        android:textColor="?attr/colorPrimary"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- Nombre del ocupante -->
+    <TextView
+        android:id="@+id/tvNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:paddingBottom="8dp"
+        android:text="Nombre: Juan Pérez"
+        android:textSize="18sp" />
+
+    <!-- Fecha de inicio -->
+    <TextView
+        android:id="@+id/tvFechaInicio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:paddingBottom="8dp"
+        android:text="Inicio: 01/05/2025"
+        android:textSize="18sp" />
+
+    <!-- Día de pago mensual -->
+    <TextView
+        android:id="@+id/tvDiaPago"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:paddingBottom="8dp"
+        android:text="Día de pago: 10"
+        android:textSize="18sp" />
+
+    <!-- Días restantes para segundo pago -->
+    <TextView
+        android:id="@+id/tvDiasRestantes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:paddingBottom="24dp"
+        android:text="Días hasta segundo pago: 25"
+        android:textColor="#FF5722"
+        android:textSize="18sp" />
+
+    <!-- Botón para eliminar ocupación -->
+    <Button
+        android:id="@+id/btnEliminar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:text="Eliminar Ocupación" />
+
+
+</LinearLayout>
